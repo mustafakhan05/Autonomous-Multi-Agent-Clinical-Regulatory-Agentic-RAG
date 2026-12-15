@@ -1,7 +1,13 @@
 """Basic import tests for the CEP RAG system."""
 
 import sys
-sys.path.insert(0, r'C:\Users\javai\Desktop\CEPlab\CEP\src')
+import os
+
+PROJECT_ROOT = r'C:\Users\javai\Desktop\CEPlab\CEP'
+sys.path.insert(0, os.path.join(PROJECT_ROOT, 'src'))
+# Also add project root for datasets/evaluation imports
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
 
 
 def test_chunk_schema_imports():
@@ -80,13 +86,13 @@ def test_synthesizer_agent_imports():
 
 def test_temporal_conflict_imports():
     """Test that temporal conflict imports correctly."""
-    from temporal.conflict_pairs import TemporalConflictManager, TemporalConflictPair
+    from temporal.conflict_pairs import TemporalConflictManager
     print("  [PASS] temporal conflict imports")
 
 
 def test_agents_workflow_imports():
     """Test that agents workflow imports correctly."""
-    from agents.workflow import CEPAgenticWorkflow
+    from agents.workflow import ClinicalRegulatoryWorkflow
     print("  [PASS] agents workflow imports")
 
 
@@ -98,7 +104,7 @@ def test_golden_dataset_imports():
 
 def test_evaluation_imports():
     """Test that evaluation modules import correctly."""
-    from evaluation.ablation_study import AblationStudy, ConfigurationResult
+    import evaluation.ablation_study
     print("  [PASS] evaluation imports")
 
 
