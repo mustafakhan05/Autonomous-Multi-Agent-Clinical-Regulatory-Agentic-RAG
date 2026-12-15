@@ -1,0 +1,72 @@
+%% architecture mermaid diagram - CEP RAG System
+%% This diagram illustrates the overall system architecture
+
+flowchart TD
+    %% Styles
+    classDef process fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+    classDef component fill:#BBDEE5,stroke:#1565C0,stroke-width:2px
+    classDef agent fill:#FFE0B2,orange,stroke:#EF6C00,stroke-width:2px
+    classDef data fill:#FFF3E0,stroke:#E65100,stroke-width:2px
+    classDef output fill:#E3F2FD,stroke:#0D47A1,stroke-width:2px
+
+    %% Subsystem: Knowledge Corpus Construction
+    subgraph KC[Knowledge Corpus Construction]
+        direction TB
+        CK[Corpus Ingestion<br/>PDF Extraction<br/>& Chunking]:::process
+        CD[Metadata Attachment<br/>Schema & IDs]:::process
+        CS[Structure-Aware<br/>Chunking]:::process
+    end
+
+    %% Subsystem: Hybrid Retrieval
+    subgraph HR[Hybrid Retrieval System]
+        direction LR
+        DR[Dense Semantic<br/>Embedding Search]:::component
+        BR[BM25 Sparse<br/>Lexical Search]:::component
+        RF[RRF Fusion<br/>Dense + BM25]:::component
+        CR[Cross-Encoder<br/>Reranker]:::component
+        MF[Metadata Filtering]:::component
+    end
+
+    %% Subsystem: Four-Agent Workflow
+    subgraph AW[Four-Agent Workflow<br/>(LangGraph)]
+        direction LR
+        PA[Agent 1: Planner<br/>& Query Decomposer]:::agent
+        RA[Agent 2: Tool-Use<br/>& Retrieval Router]:::agent
+        GA[Agent 3: Relevance<br/>& Conflict Grader]:::agent
+        SA[Agent 4: Grounded<br/>Synthesizer &<br/>Citation Verifier]:::agent
+    end
+
+    %% Subsystem: Temporal Reasoning
+    subgraph TR[Temporal Conflict Resolution]
+        direction TB
+        CL[Conflict Comparator<br/>Pub/Effective Dates]:::process
+        ID[Identify Superseded<br/>& Revoked Policies]:::process
+        RL[Resolution Engine<br/>Authority & Date Rules]:::process
+        EX[Explanation Generator]:::process
+    end
+
+    %% Output/Interface
+    subgraph UI[Interactive UI & Traces]
+        direction TB
+        VI[Streamlit Interface]:::output
+        TR[Execution Trace<br/>JSON Logger]:::output
+        CV[Citation Verification]:::output
+        AB[Abstention Guardrails]:::output
+    end
+
+    %% Connections
+    KC -->|Processed Chunks| HR
+    HR -->|Fused Results| AW
+    AW -->|Query Decomposition| KC
+    AW -->|Tool Routing| HR
+    AW -->|Temporal Check| TR
+    TR -->|Resolution Decision| AW
+    AW -->|Grounded Response| UI
+    UI -->|New Queries| KC
+    
+    %% Class assignments
+    class CK,CD,CS process
+    class DR,BR,RF,CR,MF component
+    class PA,RA,GA,SA agent
+    class CL,ID,RL,EX process
+    class VI,TR,CV,AB output

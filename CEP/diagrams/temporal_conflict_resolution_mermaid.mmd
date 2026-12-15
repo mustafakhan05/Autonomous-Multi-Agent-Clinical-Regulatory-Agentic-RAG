@@ -1,0 +1,46 @@
+%% temporal conflict resolution mermaid diagram
+
+flowchart TD
+    %% Styles
+    classDef process fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+    classDef decision fill:#FFF9C4,stroke:#FBC02D,stroke-width:2px
+    classDef outcome fill:#E3F2FD,stroke:#1976C2,stroke-width:2px
+    classDef result fill:#F44336,white-text,stroke-width:2px
+
+    %% Input
+    Q[Query with Temporal Element]:::process
+
+    %% Comparison Step
+    subgraph CP[Comparison Step]
+        direction TB
+        PD[Compare Publication Dates]:::process
+        ED[Compare Effective Dates]:::process
+        AR[Analyze Authority Hierarchy]:::process
+    end
+
+    %% Resolution Step
+    subgraph RS[Resolution Engine]
+        direction TB
+        SN[Identify Superseded Policies]:::process
+        RV[Identify Revoked Information]:::process
+        PR[Prefer Newer Authoritative Guidance]:::process
+        HP[Preserve Historical Info]:::process
+    end
+
+    %% Output
+    DO[Resolution Decision]:::outcome
+    EX[Explanation Text]:::outcome
+    DR[Documents for Auditing]:::result
+
+    %% Connections
+    Q -->|Query| CP
+    CP -->|Date/Authority Analysis| RS
+    RS -->|All Steps| DO
+    DO -->|Decision| EX
+    EX -->|Explanation| DR
+
+    %% Styling
+    class PD,ED,AR process
+    class SN,RV,PR,HP process
+    class DO,EX outcome
+    class DR result

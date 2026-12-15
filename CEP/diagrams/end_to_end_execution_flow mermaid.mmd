@@ -1,0 +1,54 @@
+%% end-to-end execution flow mermaid diagram
+
+flowchart TD
+    %% Styles
+    classDef user fill:#E0F2F1,stroke:#006064,stroke-width:2px
+    classDef process fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+    classDef agent fill:#FFE0B2,orange,stroke:#EF6C00,stroke-width:2px
+    classDef output fill:#E3F2FD,stroke:#1565C0,stroke-width:2px
+
+    %% User
+    U[User Query]:::user
+
+    %% Workflow Steps
+    subgraph WF[LangGraph Workflow]
+        direction TB
+        CQ[Classify & Decompose]:::agent
+        TR[Tool Routing]:::agent
+        EG[Evidence Grading]:::agent
+        SY[Grounded Synthesis]:::agent
+    end
+
+    %% Process Steps
+    PF[PDF Ingestion & Chunking]:::process
+    IR[Index Building (Dense/BM25)]:::process
+    RF[RRF Fusion]:::process
+    RR[Cross-Encoder Reranking]:::process
+    MT[Metadata Filtering]:::process
+
+    %% Output
+    A[Answer with Citations]:::output
+    AB[Abstention]:::output
+    TRC[Execution Trace JSON]:::output
+
+    %% Connections
+    U -->|Query| PF
+    PF -->|Processed Chunks| IR
+    IR -->|Indexes| RF
+    RF -->|RRF Results| MT
+    MT -->|Filtered Results| CQ
+    CQ -->|Sub-Queries| TR
+    TR -->|Tool Results| EG
+    EG -->|Graded Evidence| SY
+    SY -->|Answer| A
+    EG -->|Abstain?| AB
+    AB -->|Insufficient Evidence| A
+    A -->|with [DocID, Sec, Date]| TRC
+    A -->|with Abstention| TRC
+    TRC -->|Saved| U
+
+    %% Styling
+    class U user
+    class PF,IR,RF,MT process
+    class CQ,TR,EG,SY agent
+    class A,AB,TRC output

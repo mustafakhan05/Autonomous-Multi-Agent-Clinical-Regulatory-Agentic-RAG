@@ -1,0 +1,53 @@
+%% hybrid retrieval pipeline mermaid diagram
+
+flowchart LR
+    %% Styles
+    classDef input fill:#F5F5F5,stroke:#9E9E9E,stroke-width:1px
+    classDef component fill:#E3F2FD,stroke:#1976C2,stroke-width:2px
+    classDef output fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+
+    %% Input
+    Q[User Query]:::input
+
+    %% Retrieval Components
+    subgraph RD[Dense Retrieval]
+        direction TB
+        EM[Embedding Model<br/>all-MiniLM-L6-v2]:::component
+        VI[Vector Index<br/>FAISS]:::component
+        SN[Semantic Search]:::component
+    end
+
+    subgraph SR[Sparse Retrieval]
+        direction TB
+        BM[BM25 Tokenizer]:::component
+        IX[Posting List<br/>Index]:::component
+        KV[Keyword/Code Match]:::component
+    end
+
+    %% Fusion & Reranking
+    subgraph FR[Fusion & Reranking]
+        direction TB
+        RF[RRF Fusion<br/>k=60]:::component
+        CR[Cross-Encoder<br/>DeBERTa-v3]:::component
+        MN[Score Normalization]:::component
+        TR[Top-k Selection]:::component
+    end
+
+    %% Output
+    OP[Retrieved Evidence<br/>Top-k Passages]:::output
+
+    %% Connections
+    Q -->|Query| EM
+    EM -->|Embeddings| VI
+    VI -->|Search| SN
+    SN -->|Results| RF
+    BM -->|Tokenized Query| IX
+    IX -->|Results| RF
+    RF -->|RRF Scores| CR
+    CR -->|Reranked| MN
+    MN -->|Combined Scores| TR
+    TR -->|Top-k Evidence| OP
+
+    %% Styling
+    class EM,VI,SN,BM,IX,KV,RF,CR,MN,TR component
+    class Q,OP input,output
