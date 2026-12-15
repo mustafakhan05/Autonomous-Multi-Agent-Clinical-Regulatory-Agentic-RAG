@@ -7,7 +7,7 @@ import hashlib
 from typing import List, Optional, Dict, Any
 import pdfplumber
 
-from ingestion.chunk_schema import DocumentRecord, ChunkMetadata, AuthorityLevel, DocumentCategory
+from .chunk_schema import DocumentRecord, ChunkMetadata, AuthorityLevel, DocumentCategory
 
 
 @dataclass
