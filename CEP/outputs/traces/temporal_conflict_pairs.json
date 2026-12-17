@@ -1,0 +1,112 @@
+[
+    {
+        "id": "TC001",
+        "question": "What is the current maximum daily dosage of Warfarin per the most recent FDA guidance?",
+        "older_guidance": "FDA 2018: Maximum 325 mg per day (implicit from earlier guidelines)",
+        "newer_guidance": "FDA 2023 Safety Communication: Maximum 300 mg per day",
+        "resolution": "FDA 2023 guidance (300 mg/day)",
+        "rationale": "The 2023 FDA safety communication supersedes earlier guidelines based on more recent safety data and revised dosing recommendations based on post-marketing surveillance.",
+        "older_doc": "FDA_002",
+        "newer_doc": "FDA_001",
+        "status": "resolved"
+    },
+    {
+        "id": "TC002",
+        "question": "What is the current recommended cancer screening interval for average-risk patients based on the most recent guideline?",
+        "older_guidance": "FDA/Clinical 2019: Annual screening (every 1 year)",
+        "newer_guidance": "FDA/Clinical 2022: Biennial screening (every 2 years)",
+        "resolution": "FDA 2022 guideline (biennial screening)",
+        "rationale": "The 2022 clinical guideline update was based on new evidence showing comparable mortality outcomes with less harms (overdiagnosis, false positives) from less frequent screening. Recent guidelines take precedence.",
+        "older_doc": "FDA_005",
+        "newer_doc": "FDA_006",
+        "status": "resolved"
+    },
+    {
+        "id": "TC003",
+        "question": "Has the contraindication for a medication in certain patients been revoked or does it still apply?",
+        "older_guidance": "FDA 2019: Contraindication listed for specific patient group",
+        "newer_guidance": "FDA 2021: Contraindication revoked based on post-marketing surveillance",
+        "resolution": "FDA 2021 guidance (contraindication revoked)",
+        "rationale": "Post-marketing surveillance conducted between 2019-2021 demonstrated no causal relationship. The FDA formally revoked the contraindication in February 2021 based on this evidence.",
+        "older_doc": "FDA_002",
+        "newer_doc": "FDA_009",
+        "status": "resolved"
+    },
+    {
+        "id": "TC004",
+        "question": "A hospital SOP from 2019 specifies one protocol for Warfarin management, but the 2023 FDA communication provides updated guidance. Which should the hospital follow?",
+        "older_guidance": "Hospital SOP 2019: Warfarin monitoring - monthly INR checks",
+        "newer_guidance": "FDA 2023: Warfarin monitoring - quarterly INR checks for stable patients",
+        "resolution": "FDA 2023 guidance (quarterly monitoring)",
+        "rationale": "The 2023 FDA guidance takes precedence for regulatory compliance and patient safety. The hospital should update its SOP to align with the 2023 FDA communication while preserving historical protocol documentation for audit purposes.",
+        "older_doc": "SOP_institutional_10",
+        "newer_doc": "FDA_001",
+        "status": "resolved"
+    },
+    {
+        "id": "TC005",
+        "question": "How has the FDA guidance on renal dosing adjustments for anticoagulation medication changed from the 2018 clinical guideline to the 2024 safety communication?",
+        "older_guidance": "FDA 2018: Renal dosing - reduce dose by 50% for CrCl 30-50 mL/min",
+        "newer_guidance": "FDA 2024: Renal dosing - reduce dose to 2.5 mg twice daily for moderate impairment (CrCl 30-50 mL/min)",
+        "resolution": "FDA 2024 guidance (more granular recommendations)",
+        "rationale": "The 2024 FDA safety communication updated renal dosing adjustments based on recent pharmacokinetic data, providing more granular recommendations than the 2018 clinical guideline. Current FDA communications supersede earlier clinical guidelines.",
+        "older_doc": "FDA_005",
+        "newer_doc": "FDA_007",
+        "status": "resolved"
+    },
+    {
+        "id": "TC006",
+        "question": "What is the current recommended monitoring frequency for patients on anticoagulation medication per the most recent guideline, and how does it compare to the 2020 hospital SOP?",
+        "older_guidance": "Hospital SOP 2020: Monthly INR checks for all patients",
+        "newer_guidance": "FDA 2023: Quarterly INR checks for stable patients",
+        "resolution": "FDA 2023 guideline (quarterly for stable patients)",
+        "rationale": "The 2023 clinical guideline updated monitoring to quarterly for stable patients, reducing frequency from the 2020 hospital SOP which recommended monthly monitoring. The newer guideline reflects evidence that less frequent monitoring is sufficient for stable patients while maintaining safety.",
+        "older_doc": "SOP_institutional_10",
+        "newer_doc": "FDA_006",
+        "status": "resolved"
+    },
+    {
+        "id": "TC007",
+        "question": "What is the current recommended first-line therapy for this condition, and how does it compare to the 2017 guideline recommendation?",
+        "older_guidance": "FDA 2017: First-line therapy - Thiazide-type diuretics",
+        "newer_guidance": "FDA 2023: First-line therapy based on superior outcomes data from recent clinical trials",
+        "resolution": "FDA 2023 guidance (newer recommendation based on superior outcomes)",
+        "rationale": "The 2023 FDA communication recommends first-line therapy based on superior outcomes data from recent clinical trials, whereas the 2017 clinical guideline recommended thiazide-type diuretics. Newer evidence-based recommendations take precedence over older guidelines.",
+        "older_doc": "FDA_005",
+        "newer_doc": "FDA_001",
+        "status": "resolved"
+    },
+    {
+        "id": "TC008",
+        "question": "How has the FDA boxed warning for a drug class been modified from the 2019 safety communication to the 2022 update?",
+        "older_guidance": "FDA 2019: Original boxed warning with contraindication and monitoring requirements",
+        "newer_guidance": "FDA 2022: Modified boxed warning with additional contraindication and monitoring requirements based on new safety data",
+        "resolution": "FDA 2022 guidance (modified boxed warning)",
+        "rationale": "The 2022 FDA communication modified the boxed warning to include additional contraindication and monitoring requirements based on new safety data accumulated between 2019-2022. The 2019 communication established the original boxed warning; the 2022 update expands and refines it.",
+        "older_doc": "FDA_002",
+        "newer_doc": "FDA_009",
+        "status": "resolved"
+    },
+    {
+        "id": "TC009",
+        "question": "How have pediatric dosing recommendations for this medication changed from the 2016 clinical guideline to the 2023 FDA communication?",
+        "older_guidance": "FDA 2016: Pediatric dosing - weight-band-based dosing (80-90 mg/kg/day divided twice daily for otitis media)",
+        "newer_guidance": "FDA 2023: Pediatric dosing - age-stratified recommendations with enhanced safety monitoring requirements",
+        "resolution": "FDA 2023 guidance (age-stratified recommendations)",
+        "rationale": "The 2023 FDA communication updated pediatric dosing with more granular age-stratified recommendations and safety monitoring requirements, replacing the 2016 weight-band-based dosing. The newer recommendations provide more specific guidance for different age groups with enhanced safety monitoring.",
+        "older_doc": "FDA_005",
+        "newer_doc": "FDA_009",
+        "status": "resolved"
+    },
+    {
+        "id": "TC010",
+        "question": "When a hospital SOP conflicts with FDA guidance, which takes precedence for clinical decision-making and regulatory compliance?",
+        "older_guidance": "Hospital SOP: Hospital protocol takes precedence in institutional settings",
+        "newer_guidance": "FDA 2023: FDA guidance takes precedence for regulatory compliance and patient safety",
+        "resolution": "FDA 2023 guidance (FDA takes precedence for regulatory compliance)",
+        "rationale": "FDA guidance takes precedence for regulatory compliance and patient safety. However, the hospital should document both the SOP and the FDA guidance, and clinical judgment should be used. The hospital may update its SOP to align with FDA guidance while preserving the original SOP for audit trail purposes.",
+        "older_doc": "SOP_institutional_10",
+        "newer_doc": "FDA_001",
+        "status": "resolved"
+    }
+]

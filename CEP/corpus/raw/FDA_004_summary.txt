@@ -1,0 +1,6 @@
+FDA Safety Communication: FDA Safety Communication: DOACs Bleeding Risk
+Publisher: FDA
+Date: 2023-04-01
+Category: safety_communication
+URL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-safety-communications/fda-safety-communication-director-apixaban
+Status: Could not fully fetch, summary only

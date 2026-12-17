@@ -1,0 +1,6 @@
+FDA Safety Communication: FDA Safety Communication: Warfarin Maximum Daily Dosage
+Publisher: FDA
+Date: 2023-04-01
+Category: safety_communication
+URL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-safety-communications/fda-safety-communication-warfarin-maximum-daily-dose
+Status: Could not fully fetch, summary only

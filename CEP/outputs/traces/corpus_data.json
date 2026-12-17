@@ -1,0 +1,116 @@
+{
+  "documents": [
+    {
+      "doc_id": "FDA_001_summary",
+      "title": "FDA_001_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: Warfarin Maximum Daily Dosage\nPublisher: FDA\nDate: 2023-04-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medi"
+    },
+    {
+      "doc_id": "FDA_002_summary",
+      "title": "FDA_002_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: Aspirin Contraindications\nPublisher: FDA\nDate: 2019-02-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medicati"
+    },
+    {
+      "doc_id": "FDA_003_summary",
+      "title": "FDA_003_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: Statin-Induced Diabetes Risk\nPublisher: FDA\nDate: 2022-05-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medic"
+    },
+    {
+      "doc_id": "FDA_004_summary",
+      "title": "FDA_004_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: DOACs Bleeding Risk\nPublisher: FDA\nDate: 2023-04-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-saf"
+    },
+    {
+      "doc_id": "FDA_005_summary",
+      "title": "FDA_005_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: Clinical Practice Guideline: Hypertension\nPublisher: American Heart Association\nDate: 2017-06-01\nCategory: clinical_guideline\nURL: https://www.ahajournals.org/doi/10.1161/HYP"
+    },
+    {
+      "doc_id": "FDA_006_summary",
+      "title": "FDA_006_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: Clinical Practice Guideline: Cancer Screening\nPublisher: JAMA\nDate: 2022-11-01\nCategory: clinical_guideline\nURL: https://jamanetwork.com/journals/jamainternal/fullarticle/278"
+    },
+    {
+      "doc_id": "FDA_007_summary",
+      "title": "FDA_007_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: Rivaroxaban Renal Dosing\nPublisher: FDA\nDate: 2024-07-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medicatio"
+    },
+    {
+      "doc_id": "FDA_008_summary",
+      "title": "FDA_008_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: Clinical Practice Guideline: Anticoagulation AF\nPublisher: American Heart Association\nDate: 2019-02-01\nCategory: clinical_guideline\nURL: https://www.ahajournals.org/doi/10.11"
+    },
+    {
+      "doc_id": "FDA_009_summary",
+      "title": "FDA_009_summary",
+      "publication_date": "2023-04-01",
+      "effective_date": "2023-04-01",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "source_url": "FDA summary",
+      "is_synthetic": true,
+      "content": "FDA Safety Communication: FDA Safety Communication: Simvastatin Dosing\nPublisher: FDA\nDate: 2021-03-01\nCategory: safety_communication\nURL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-safe"
+    },
+    {
+      "doc_id": "SOP_institutional_10",
+      "title": "SOP_institutional_10",
+      "publication_date": "2020-05-01",
+      "effective_date": "2020-05-01",
+      "authority_level": "HOSPITAL_SOP",
+      "document_category": "SOP",
+      "source_url": "institutional",
+      "is_synthetic": true,
+      "content": "# Institutional Hospital SOP: Warfarin Monitoring\n\n**Document ID**: SOP_institutional_10\n**Publisher**: Hospital\n**Publication Date**: 2020-05-01\n**Category**: hospital_sop\n**Synthetic Flag**: TRUE - "
+    }
+  ],
+  "embeddings": [],
+  "corpus_size": 10
+}

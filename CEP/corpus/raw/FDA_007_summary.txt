@@ -1,0 +1,6 @@
+FDA Safety Communication: FDA Safety Communication: Rivaroxaban Renal Dosing
+Publisher: FDA
+Date: 2024-07-01
+Category: safety_communication
+URL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-safety-communications/fda-safety-communication-rivaroxaban
+Status: Could not fully fetch, summary only

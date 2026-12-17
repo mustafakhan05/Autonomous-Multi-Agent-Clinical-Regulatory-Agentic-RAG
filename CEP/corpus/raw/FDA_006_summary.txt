@@ -1,0 +1,6 @@
+FDA Safety Communication: Clinical Practice Guideline: Cancer Screening
+Publisher: JAMA
+Date: 2022-11-01
+Category: clinical_guideline
+URL: https://jamanetwork.com/journals/jamainternal/fullarticle/2784340
+Status: Could not fully fetch, summary only

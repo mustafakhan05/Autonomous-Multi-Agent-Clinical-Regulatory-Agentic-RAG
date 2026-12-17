@@ -1,0 +1,6 @@
+FDA Safety Communication: FDA Safety Communication: Statin-Induced Diabetes Risk
+Publisher: FDA
+Date: 2022-05-01
+Category: safety_communication
+URL: https://www.fda.gov/drugs/drug-safety-and-fda-medication-safety-communications/safety-communication-fda-revises-labeling-to-reflect-new-data-about-statins-and-blood-sugar-levels
+Status: Could not fully fetch, summary only
