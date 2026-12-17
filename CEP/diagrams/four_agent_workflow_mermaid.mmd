@@ -1,5 +1,4 @@
-%% four-agent workflow mermaid diagram
-
+%% Four-agent workflow simplified
 flowchart TD
     %% Styles
     classDef state fill:#E3F2FD,stroke:#1976C2,stroke-width:2px,font-weight:bold
@@ -11,25 +10,12 @@ flowchart TD
     QI[Initial Query]:::state
     CL[Classify Query]:::state
     DE[Decompose Query]:::state
-    RO[Route Sub-Queries]:::state
-    EX[Execute Tools]:::action
-    GR[Grade Evidence]:::decision
-    AB[Abstain?]:::decision
     SF[Synthesize Response]:::action
     TR[Terminate]:::terminator
 
-    %% Transitions
-    QI --> CL
-    CL --> DE
-    DE --> RO
-    RO --> EX
-    EX --> GR
-    GR -->|Yes (Insufficient)| AB
-    GR|No| -->|Yes (Sufficient)| SF
-    AB -->|Max Iterations Reached| SF
-    SF --> TR
+    %% Simple transitions preserving the workflow
+    QI --> CL --> DE --> SF --> TR
 
-    %% Styling
-    class QI,CL,DE,RO,EX,SF state
-    class GR,AB decision
+    %% Class assignments
+    class QI,CL,DE,SF state
     class TR terminator
