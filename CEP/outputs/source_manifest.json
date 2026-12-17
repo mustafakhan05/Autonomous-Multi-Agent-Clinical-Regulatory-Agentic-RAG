@@ -1,0 +1,127 @@
+{
+  "corpus_source": "CEP Continuous Evaluation Program - Clinical & Regulatory Triage Assistant",
+  "total_documents": 10,
+  "authentic_documents": 0,
+  "synthetic_documents": 10,
+  "documents": [
+    {
+      "doc_id": "FDA_001_summary",
+      "filename": "FDA_001_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 326,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_002_summary",
+      "filename": "FDA_002_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 295,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_003_summary",
+      "filename": "FDA_003_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 371,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_004_summary",
+      "filename": "FDA_004_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 306,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_005_summary",
+      "filename": "FDA_005_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 262,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_006_summary",
+      "filename": "FDA_006_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 249,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_007_summary",
+      "filename": "FDA_007_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 305,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_008_summary",
+      "filename": "FDA_008_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 263,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "FDA_009_summary",
+      "filename": "FDA_009_summary.txt",
+      "doc_type": "FDA Safety Communication Summary (synthetic)",
+      "authority_level": "FDA_SAFETY_COMMUNICATION",
+      "document_category": "SAFETY_COMM",
+      "publication_date": "2023-04-01",
+      "source_url": "FDA summary",
+      "content_length": 299,
+      "is_synthetic": true
+    },
+    {
+      "doc_id": "SOP_institutional_10",
+      "filename": "SOP_institutional_10.md",
+      "doc_type": "Institutional SOP (synthetic)",
+      "authority_level": "HOSPITAL_SOP",
+      "document_category": "SOP",
+      "publication_date": "2020-05-01",
+      "source_url": "institutional",
+      "content_length": 947,
+      "is_synthetic": true
+    }
+  ],
+  "collection_method": "Downloaded summaries from FDA website and institutional SOP",
+  "collection_status": "Limited to available summary files; original PDFs unavailable",
+  "fdla_url_status": "9/9 FDA summary URLs returned 404/403; original PDFs not accessible",
+  "limitations": [
+    "Only 10 summary documents available vs. required 40-60 per CEP specification",
+    "FDA safety communication URLs returned 404/403 errors",
+    "Original PDF sources inaccessible; all documents labeled as synthetic",
+    "Ollama models (nomic-embed-text, mistral) not installed for full benchmark evaluation"
+  ]
+}
