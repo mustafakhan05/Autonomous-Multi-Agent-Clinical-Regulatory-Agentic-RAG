@@ -115,13 +115,15 @@
       "is_synthetic": true
     }
   ],
-  "collection_method": "Downloaded summaries from FDA website and institutional SOP",
-  "collection_status": "Limited to available summary files; original PDFs unavailable",
+  "collection_method": "Downloaded summaries from FDA website and institutional SOP; original PDFs inaccessible",
+  "collection_status": "LIMITED: Only 10 summary documents available; original PDFs from FDA URLs returned 404/403 errors",
   "fdla_url_status": "9/9 FDA summary URLs returned 404/403; original PDFs not accessible",
+  "other_sources_attempted": "None - all authoritative source URLs blocked",
   "limitations": [
     "Only 10 summary documents available vs. required 40-60 per CEP specification",
     "FDA safety communication URLs returned 404/403 errors",
-    "Original PDF sources inaccessible; all documents labeled as synthetic",
-    "Ollama models (nomic-embed-text, mistral) not installed for full benchmark evaluation"
+    "Original PDFs inaccessible; all documents labeled as synthetic with transparent provenance",
+    "Ollama models (nomic-embed-text, mistral) not installed for full benchmark evaluation",
+    "No authentic downloaded documents from FDA or other healthcare authorities"
   ]
 }
